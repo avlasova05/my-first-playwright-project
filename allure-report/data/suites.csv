@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","1241","Test Login","webkit","Fri Oct 24 15:06:18 MSK 2025","failed","Fri Oct 24 15:06:19 MSK 2025","","allure.spec.js","",""
+"","1291","Test Login","firefox","Fri Oct 24 15:06:18 MSK 2025","failed","Fri Oct 24 15:06:19 MSK 2025","","allure.spec.js","",""
+"","121","Test Login","chromium","Fri Oct 24 15:07:03 MSK 2025","failed","Fri Oct 24 15:07:03 MSK 2025","","allure.spec.js","",""
